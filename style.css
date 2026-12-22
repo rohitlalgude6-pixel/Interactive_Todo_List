@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #667eea, #764ba2, #a18cd1);
+}
+
+.container {
+    background: rgba(255,255,255,0.96);
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(20,20,70,0.25);
+    border: 1px solid rgba(255,255,255,0.7);
+}
+
+h1 {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    color: #302b63;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #77758d;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 2px solid #e3e5f3;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #7657e8;
+    box-shadow: 0 0 0 4px rgba(118,87,232,0.12);
+}
+
+button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(102,126,234,0.3);
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.filters button {
+    flex: 1;
+    background: #f0edff;
+    color: #6851bd;
+}
+
+.filters button:hover,
+.filters button:focus {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+#list {
+    list-style: none;
+}
+
+#list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #f7f6ff;
+    border: 1px solid #ebe8ff;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+#list li:hover {
+    transform: translateX(4px);
+    background: #f0edff;
+}
+
+#list li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #33334d;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#list li.done span {
+    text-decoration: line-through;
+    color: #a3a0b5;
+}
+
+#list li button {
+    padding: 9px 13px;
+    font-size: 12px;
+}
+
+#list li button[data-action="delete"] {
+    background: #ff5b72;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eeeaf8;
+}
+
+#count {
+    color: #625c80;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#clear {
+    background: linear-gradient(135deg, #ff758c, #ff5268);
+    font-size: 12px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 23px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+    }
+
+    #list li {
+        flex-wrap: wrap;
+    }
+}
+/* Bigger and clearer buttons */
+
+button {
+    padding: 16px 23px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 12px;
+    min-height: 48px;
+}
+
+/* Add Task button */
+form button {
+    min-width: 125px;
+    font-size: 15px;
+}
+
+/* Filter buttons */
+.filters button {
+    min-height: 52px;
+    font-size: 15px;
+}
+
+/* Task text */
+#list li span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #292943;
+}
+
+/* Done and Delete buttons */
+#list li button {
+    padding: 12px 18px;
+    min-height: 45px;
+    font-size: 14px;
+}
+
+/* Clear Completed button */
+#clear {
+    padding: 14px 20px;
+    min-height: 48px;
+    font-size: 14px;
+}
+
+/* Task counter */
+#count {
+    font-size: 16px;
+    font-weight: 700;
+}
+/* Clear filter buttons */
+.filters button {
+    background: #5541b8;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    min-height: 55px;
+    border: 2px solid #5541b8;
+}
+
+/* Hover effect */
+.filters button:hover,
+.filters button:focus {
+    background: #30216f;
+    color: white;
+}
+
+/* Clear task text */
+#list li span {
+    color: #202044;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Bigger task buttons */
+#list li button {
+    min-width: 85px;
+    min-height: 48px;
+    font-size: 14px;
+}
+
+/* Clear counter */
+#count {
+    color: #30216f;
+    font-size: 17px;
+}
+
+/* Better input visibility */
+input {
+    color: #202044;
+    font-size: 16px;
+    border: 2px solid #c5c0e5;
+}
+
+/* Better task cards */
+#list li {
+    background: #f1efff;
+    border: 1px solid #dcd5ff;
+    padding: 17px;
+    border-radius: 14px;
+}
